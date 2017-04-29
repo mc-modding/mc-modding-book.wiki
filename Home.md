@@ -1,1 +1,1 @@
-Welcome to the mc-modding-book wiki!
+Добро пожаловать на вики учебника по созданию Minecraft модов!
